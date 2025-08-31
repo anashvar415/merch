@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GDG Merchandise Store</string>
+    <string name="gdg_logo">GDG Logo</string>
+    <string name="gdg_nit_silchar">Google Developer Groups\nOn Campus - National Institute of Technology, Silchar</string>
+    <string name="merchandise_store">Merchandise Store</string>
+    <string name="enter_email">Email</string>
+    <string name="enter_password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+</resources>

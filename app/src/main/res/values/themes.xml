@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base light theme -->
+    <style name="Base.Theme.MerchandiseStore" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your theme colors -->
+        <item name="colorPrimary">@color/gdg_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gdg_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+    </style>
+
+    <style name="Theme.MerchandiseStore" parent="Base.Theme.MerchandiseStore" />
+</resources>

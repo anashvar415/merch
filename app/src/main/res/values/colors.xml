@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- GDG Colors -->
+    <color name="gdg_blue">#4285F4</color>
+    <color name="gdg_blue_dark">#3367D6</color>
+    <color name="gdg_green">#34A853</color>
+    <color name="gdg_green_dark">#2E8B47</color>
+    <color name="gdg_red">#EA4335</color>
+    <color name="gdg_yellow">#FBBC05</color>
+    <color name="green">#4CAF50</color>
+    <color name="gray">#757575</color>
+    <color name="background">#F8F9FA</color>
+
+    <!-- Missing colors referenced in activity_login.xml -->
+    <color name="backgroundColor">@color/white</color>
+    <color name="primaryColor">@color/gdg_blue</color>
+
+</resources>
